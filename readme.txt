@@ -10,13 +10,13 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 
 1. How many assignment points do you believe you completed (replace the *'s with your numbers)?
 
-*/13
+13/13
 - 1/1 Readme
 - 2/2 Basic HTML content
 - 2/2 Basic CSS styling
-- */2 Advanced feature
-- */3 Responsive layout
-- */1 Passes validation checks
+- 2/2 Advanced feature
+- 3/3 Responsive layout
+- 1/1 Passes validation checks
 - 2/2 Embraces spirit of the assignment
 
 2. What (a) basic features, (b) CSS features, and (c) advanced features did you include in your portfolio?
@@ -25,24 +25,28 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 - Landing Home Page
 - Navigation via clickable text/buttons 
 - Links to Social Media
+- Total 3 pages: Landing, Projects, Android Journey 
+- Contact Me Form for Validation Purposes
 
 (b) CSS features
 - selectors 
-- type seletors 
+- type selectors 
 - class selector
 - color and background
 - typography
 - positioning
-- flexbox 
+- flex-box 
 - transitions
 - pseudo-classes
 
 (c) Advanced features
-- timeline responsive layout and animations
-
+- Android journey timeline responsive layout and animations
+- Projects responsive layout and animations
+- Responsive layout included having a menu for nav bar 
+- A few interactive clicks in social media such as hovering and animating
 
 3. How long, in hours, did it take you to complete this assignment?
-- 3 hours
+- 6 hours
 
 
 4. What online resources did you consult when completing this assignment? (list specific URLs)
@@ -51,17 +55,14 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 - Material Design Builder: https://material-foundation.github.io/material-theme-builder/
 - Youtube: https://www.youtube.com/watch?v=t5AE66WgQD0
 - FontAwesome: https://fontawesome.com/search?o=r&c=music-audio&s=solid&f=sharp-duotone
-
+- Youtube: https://www.youtube.com/watch?v=-HeadgoqJ7A
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
-
+None as I found Youtube to be most resourceful. But I did ask some people on discord about requirements of the project such as if we needed Responsive Layout and Validation CHecking. 
 
 
 6. Is there anything special we need to know in order to run your code?
-
-
-
-TODO:
-- Project (Basic & Required)
-- Image gallery for research project(advanced)
-
+1. Install Open Live Server extension on VSCode
+2. Clone the repo from the classroom github from the linked URL in the assignment to your local VSCode
+3. Right click on index.html file and click Open with Live Server
+4. Enjoy!

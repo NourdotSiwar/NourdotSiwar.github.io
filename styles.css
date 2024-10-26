@@ -44,12 +44,12 @@
 
 /* social links */
 .social_media i{
-      font-size: 30px;
-      margin-right: 10px;
       background-color: #1f6587;
       color: white;
       border-radius: 50%;
-      padding:15px;
+      padding: 17px;
+      font-size: 20px;
+      margin: 0 5px;
       transition: all 0.3s ease;
 }
 
