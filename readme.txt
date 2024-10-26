@@ -38,7 +38,7 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 - pseudo-classes
 
 (c) Advanced features
-
+- timeline responsive layout and animations
 
 
 3. How long, in hours, did it take you to complete this assignment?
@@ -49,6 +49,8 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 - Youtube: https://www.youtube.com/watch?v=8iXHciqlAdA
 - Youtube: https://www.youtube.com/watch?v=-Yw9gBHE60E
 - Material Design Builder: https://material-foundation.github.io/material-theme-builder/
+- Youtube: https://www.youtube.com/watch?v=t5AE66WgQD0
+- FontAwesome: https://fontawesome.com/search?o=r&c=music-audio&s=solid&f=sharp-duotone
 
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
