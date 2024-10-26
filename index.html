@@ -2,23 +2,80 @@
 <html lang="en">
 
 <!--
-WRITTEN BY: Your name here
-EMAIL: Your email here
+WRITTEN BY: Nour Siwar
+EMAIL: nour.siwar@outlook.com
 -->
 
 <head>
   <meta charset="utf-8">
-  <meta name="author" content="Your name here">
-  <meta name="description" content="description of your page">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Nour Siwar">
+  <meta name="description" content="Android Developer Portfolio">
    <!-- you would link to an external stylesheet here! -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
    <!-- you would also link to Bootstrap here! -->
-  <title>title here</title>
+
+   <!-- favicon -->
+    <link rel="icon" href="favicon.png" type="image/png">
+  <title>Nour Siwar</title>
 </head>
 <body>
-  <p>
-    <a href="http://validator.w3.org/check?uri=referer">
-       W3C validator
-    </a>
-  </p>
+
+  <!-- Navigation Bar -->
+   <nav class="navbar">
+    <div class ="navdiv">
+      <div class ="logo"><a href="#home">Nour Siwar</a></div>
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#cv">Curriculum Vitae</a></li>
+          <button><a href="#contact">Contact Me!</a></button>
+        </ul>
+      </div>
+    </div>
+   </nav>
+
+  <!-- Home Section -->
+   <!-- In home section,
+    let's include: 
+    - profile picture 
+    - an aspiring android developer title
+    - hobbies
+    
+     -->
+    <section id="home">
+
+      <div class="home">
+        <div class="intro_container">
+        <div class="intro_box">
+          <img src="profile_pic.jpg" alt="Nour Siwar">
+        </div>
+
+        <div class="intro_box">
+          <div class="intro_text">
+            <h1>Hey there, I'm Nour, nice to meet you!</h1>
+            <p>Hi! I'm Nour Siwar, a Computer Science student at the University of California, Irvine. 
+              I am passionate about Android Development and I am always looking for new opportunities to learn and grow.
+              I am currently working on a few projects that I am excited to share with you!</p>
+          </div>
+
+          <div class="social_media">
+            <!-- linkedin -->
+            <a href="https://www.linkedin.com/in/nour-siwar/" target="_blank">
+              <i class="fab fa-linkedin"></i>
+          </a>          
+            <!-- github -->
+            <a href="https://github.com/NourdotSiwar" target="_blank">
+              <i class="fab fa-github"></i>
+            </a>
+            <!-- email -->
+             <a href="mailto:nour.siwar@outlook.com" target="_blank">
+              <i class="fas fa-envelope"></i>
+          </div>
+        </div>  
+      </div>
+    </section>
+
+    
 </body>
 </html>
