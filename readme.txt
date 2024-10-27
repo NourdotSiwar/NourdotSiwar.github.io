@@ -27,6 +27,7 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 - Links to Social Media
 - Total 3 pages: Landing, Projects, Android Journey 
 - Contact Me Form for Validation Purposes
+- Project list 
 
 (b) CSS features
 - selectors 
@@ -46,7 +47,7 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 - A few interactive clicks in social media such as hovering and animating
 
 3. How long, in hours, did it take you to complete this assignment?
-- 6 hours
+- 11 hours
 
 
 4. What online resources did you consult when completing this assignment? (list specific URLs)
@@ -59,7 +60,6 @@ Talking to classmates about class material, assignment requirements, etc. is a g
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
 None as I found Youtube to be most resourceful. But I did ask some people on discord about requirements of the project such as if we needed Responsive Layout and Validation CHecking. 
-
 
 6. Is there anything special we need to know in order to run your code?
 1. Install Open Live Server extension on VSCode
