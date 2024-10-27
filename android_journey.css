@@ -1,4 +1,3 @@
-/* Timeline */
 .timeline{
       position: relative;
       max-width: 1200px;
@@ -24,7 +23,6 @@
       }
 }
 
-/* 4 cards */
 .timeline_container:nth-child(1){
       animation-delay: 0.5s;
 }
@@ -39,6 +37,17 @@
 
 .timeline_container:nth-child(4){
       animation-delay: 2s;
+}
+
+
+.content-box h2 {
+      text-align: center;
+      margin-bottom: 10px;
+}
+
+.content-box p {
+      text-align: center;
+      margin-bottom: 10px;
 }
 
 .text-box {
@@ -64,7 +73,7 @@
       border-radius: 50%;
       top: 25px;
       z-index: 10;
-      background-color: #fff; /* Optional: add a background color to make icons stand out */
+      background-color: #fff;
       display: flex;
       align-items: center;
       justify-content: center;

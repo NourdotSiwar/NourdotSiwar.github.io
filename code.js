@@ -1,7 +1,7 @@
 function toggleNav() {
-      const navLinks = document.querySelector('.nav-menu');
-      navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
-  }  
+    const navLinks = document.querySelector('.nav-menu');
+    navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+}  
 
 const modal = document.getElementById("contact-modal");
 
@@ -24,13 +24,6 @@ window.onclick = function(event) {
 }
 
 document.getElementById('contact-form').onsubmit = function() {
-
-    // get values to send email to me
-    const name = document.getElementById('name').value;
-    const email = document.getElementById('email').value;
-    const message = document.getElementById('message').value;
-
-
     modal.style.display = "none";
     return true; 
 }
