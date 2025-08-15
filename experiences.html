@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+
+<!--
+WRITTEN BY: Nour Siwar
+EMAIL: nour.siwar@outlook.com
+-->
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Nour Siwar">
+  <meta name="description" content="Android Developer Portfolio">
+   <!-- you would link to an external stylesheet here! -->
+    <link rel="stylesheet" href="experiences.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+   <!-- you would also link to Bootstrap here! -->
+
+   <!-- favicon -->
+    <link rel="icon" href="favicon.png" type="image/png">
+  <title>Nour Siwar</title>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+   <nav class="navbar">
+    <div class ="navdiv">
+      <div class ="logo"><a href="index.html">Nour Siwar</a></div>
+        
+      <button class="nav-toggle" onclick="toggleNav()">☰</button>
+    
+      <div class="nav-menu">
+          <ul>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+          <li><button id="contact-btn">Contact Me!</button></li>
+        </ul>
+      </div> 
+
+      <div id="contact-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Get in touch!</h2>
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                
+              <input type="hidden" name="access_key" value="236343f3-3106-446a-bee8-5af0d1da06e8">
+              
+              <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+    
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+    
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <div class="submit-btn-div">
+                <button type="submit" id="submit-btn">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    </div>
+   </nav>
+
+  <!-- My  Experiences Section -->
+    <section id="experience">
+      <div class="experiences">
+     
+        <div class="timeline">
+          <div class="timeline_container right-container">
+            <div class="text-box">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <h2>Android Engineer</h2>
+              <h3>UC Irvine Student Center Events & Service</h3>
+              <h4>Mar 2025 - Present</h4>
+              <p>Officially overhauled and re-launched our Android university applications such as <a href="https://play.google.com/store/apps/details?id=edu.uci.ZotFinder&hl=en_US">ZotFinder</a> while working with other teams (iOS, Web, Design, and Marketing). I was the only Android Engineer on my team and have refactored our legacy codebase from Java to Kotlin, and XML to Jetpack Compose. Another app is currently in the overhaul phase and a third app similar to Twitch will be in the making soon!</p>
+              <span class="right-container-arrow"></span>
+            </div>
+          </div>
+
+          <div class="timeline_container left-container">
+            <div class="text-box">
+              <i class="fa-solid fa-cloud"></i>
+              <h2>Software Development Engineer Intern</h2>
+              <h3>Amazon</h3>
+              <h4>June 2025 - Sep 2025</h4>
+              <p>First Cloud Internship where I learned AWS such as Lambda, API Gateway, DynamoDB, SNS, IAM, CloudWatch, Cloud Development Kit. Also this is where I created my first full-stack project where the backend was a Lambda triggered by a SNS event and an API that I made and the frontend was comprised of React and Cloudscape UI.</p>
+              <span class="left-container-arrow"></span>
+            </div>
+          </div>
+
+         <div class="timeline_container right-container">
+            <div class="text-box">
+              <i class="fa-sharp-duotone fa-solid fa-hand-holding-medical"></i>
+              <h2>Android Developer</h2>
+              <h3>UC Irvine Health</h3>
+              <h4>Jul 2023 - Jul 2025</h4>
+              <p>First research experience in addition to hands on Android Development to make an Android application involving Google Machine Learning Kit for Glaucoma patients. Transitioned the application's UI from XML to Jetpack Compose. Ended up being promoted to Android and Web Team Lead before passing down the torch!</p>
+              <span class="right-container-arrow"></span>
+            </div>
+          </div>
+
+          
+          <div class="timeline_container left-container">
+            <div class="text-box">
+              <i class="fa-sharp-duotone fa-solid fa-map"></i>
+              <h2>Android Product Engineer Intern</h2>
+              <h3>ESRI</h3>
+              <h4>June 2024 - Sep 2024</h4>
+              <p>First Android Frontend Internship where I learned Jetpack Compose and converted a lot of applications from Kotlin to Java and XML to Compose, this was my first in-person internship where I had my first in-person hackathon </p>
+              <span class="left-container-arrow"></span>
+            </div>
+          </div>
+
+          
+          <div class="timeline_container right-container">
+            <div class="text-box">
+              <i class="fa-sharp-duotone fa-solid fa-music"></i>
+              <h2>Android Software Engineer Intern</h2>
+              <h3>SiriusXM</h3>
+              <h4>Jan 2024 - April 2024</h4>
+              <p>First Android Backend Internship where I collaborated with my mentor on designing a feature in the SiriusXM application with Google's Engage SDK, this is where I learned about Workmanager, Broadcast Receiver, and in general more about the Kotlin language as well as integrating SDKs</p>
+              <span class="right-container-arrow"></span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    
+    <script src="code.js"></script>
+</body>
+</html>
